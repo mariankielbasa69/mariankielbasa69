@@ -1,0 +1,30 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  margin: 40px;
+}
+
+table { margin: 20px auto; border-collapse: collapse; }
+th, td { border: 1px solid #333; padding: 8px 16px; }
+
+th { background-color: #f0a030; color: white; }
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.zwykla td{
+  background-color: rgb(20, 101, 173);
+
+}
+
+.Rzadka td{
+  background-color: blue;
+}
+.epickie td{
+  background-color: #7300ff;
+}
+.Legendarna{
+  background-color: chartreuse;
+}
